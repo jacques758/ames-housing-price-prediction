@@ -5,6 +5,12 @@
 
 A reproducible regression case study built with pandas and scikit-learn. It replaces a broad coursework notebook with a focused package, executed narrative, tests, and measured results.
 
+## Live demo
+
+The public Streamlit demo requires no account and no API key. Visitors can adjust influential housing features, generate an estimate with the verified pipeline, and inspect the measured diagnostics.
+
+**Live URL:** added after the deployment is verified.
+
 ## Verified result
 
 Gradient Boosting ranked first with a **five-fold training RMSE of $28,640** and mean **R² of 0.861**. On the untouched validation set, it achieved **RMSE $32,819**, **MAE $17,915**, and **R² 0.860**. The run used 1,460 homes and 80 input features with random seed 42.
@@ -59,6 +65,8 @@ The dataset itself stays out of Git history. `tests/fixtures/ames_tiny.csv` is a
 ## Project structure
 
 ```text
+app.py           no-login Streamlit prediction and diagnostics demo
+demo/            trusted fitted model plus non-sensitive default input profile
 ames_housing/    reusable data, modeling, reporting, and training code
 notebooks/       executed narrative case study
 tests/           deterministic offline tests and fixture

@@ -7,5 +7,6 @@ __pycache__/
 .venv/
 data/
 artifacts/*.joblib
+!demo/model.joblib
 notebooks/.ipynb_checkpoints/
 *.log
