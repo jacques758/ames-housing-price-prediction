@@ -11,8 +11,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.12"
           cache: pip
@@ -20,4 +20,3 @@ jobs:
       - run: ruff check .
       - run: pytest --cov=ames_housing --cov-report=term-missing
       - run: jupyter nbconvert --to notebook --execute notebooks/ames_housing_case_study.ipynb --output executed.ipynb --ExecutePreprocessor.timeout=600
-
