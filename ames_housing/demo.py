@@ -8,7 +8,6 @@ import joblib
 import pandas as pd
 from sklearn.pipeline import Pipeline
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEMO_DIR = PROJECT_ROOT / "demo"
 

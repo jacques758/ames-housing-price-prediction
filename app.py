@@ -8,7 +8,6 @@ import streamlit as st
 
 from ames_housing.demo import load_demo_assets, predict_price
 
-
 ROOT = Path(__file__).resolve().parent
 ARTIFACTS = ROOT / "artifacts"
 
