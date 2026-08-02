@@ -9,7 +9,7 @@ A reproducible regression case study built with pandas and scikit-learn. It repl
 
 The public Streamlit demo requires no account and no API key. Visitors can adjust influential housing features, generate an estimate with the verified pipeline, and inspect the measured diagnostics.
 
-**Live URL:** added after the deployment is verified.
+**Live URL:** [Ames Housing Price Lab](https://ames-housing-price-lab.streamlit.app/)
 
 ## Verified result
 
